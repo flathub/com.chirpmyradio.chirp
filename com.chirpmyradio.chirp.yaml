@@ -39,7 +39,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/kk7ds/chirp.git
-        commit: 89f2e95d8330085c53fdd0c29f42cccd4c23ef71
+        commit: 5dc7856b464f1637ba6f51a8a875c2427841c59b
 
       - type: patch
         path: patches/version-number-injector.patch
